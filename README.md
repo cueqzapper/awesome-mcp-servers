@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://picorn.com/img/android-chrome-192x192.png" height="14"/> [Picorn](https://github.com/picorncom/picorn-mcp) - Hosted MCP server of the Picorn design editor: create editable social posts, carousels and flyers with layers, a free photo and icon library and rendered previews (endpoint https://picorn.com/mcp)
 
 <br />
 
